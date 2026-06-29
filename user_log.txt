@@ -1,3 +1,8 @@
 User: how was the performance -> Bot: I'm sorry, I didn't understand that. Can you try again?
 User: How much is the tuition fees? -> Bot: Tuition for undergrads starts at $10,000 per year.
 User: Are any financial aids available? -> Bot: Merit scholarships cover up to 50% of tuition fees for students with outstanding academic records.
+User: Tell me about the admission process -> Bot: Admissions are open now—visit our website to apply.
+User: ok -> Bot: Our digital library provides access to over 50,000 e-books and 10,000 journals.
+User: ok -> Bot: Use your student ID to borrow up to 5 books.
+User: ok -> Bot: Use your student ID to borrow up to 5 books.
+User: ok -> Bot: Our digital library provides access to over 50,000 e-books and 10,000 journals.
